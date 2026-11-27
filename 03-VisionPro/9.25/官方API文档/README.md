@@ -1,17 +1,24 @@
-# 官方 API 文档
+# 官方 API 文档在线索引
 
-| 入口 | 用途 |
+换电脑后，有网络即可打开 Cognex 的公开资料。登录 GitHub 后，也可以直接在私有仓库查看中文笔记和常用类名。
+
+| 在线入口 | 版本与用途 |
 | --- | --- |
-| [VisionPro 9.25 SR1 Programming Reference](https://docs.cognex.com/vpronine_925sr1/web/EN/help/html/c734fd73-182a-4d89-881e-e4a6aa6059b2.htm) | 查产品 API，优先以完整类名和成员名检索 |
-| [CogRectangleAffine 类](https://docs.cognex.com/vpronine_925sr1/web/EN/help/html/T_Cognex_VisionPro_CogRectangleAffine.htm) | 可直接查看的类页，包含构造函数、属性和方法 |
-| [VisionPro 9.25 SR1 Quick Reference](https://support.cognex.com/docs/vpronine_925sr1/EN/VisionProQuickReference.pdf) | 安装、工具与本机文档入口 |
-| [VisionPro 9.25 SR1 发布说明](https://support.cognex.com/docs/vpronine_925sr1/support/EN/AboutThisRelease.pdf) | SR1 的版本差异与 3D 要求 |
+| [Cognex 在线 API 目录](https://docs.cognex.com/vpro_0x091600/web/EN/help/) | **9.22**。已用浏览器打开。展开左侧 Programming Reference 查命名空间和类，可参考通用 API。 |
+| [Cognex VisionPro 产品支持](https://support.cognex.com/en/products/visionpro) | 官方产品资料入口。查下载和说明时，先核对页面标明的版本。 |
+| [Cognex 发布说明](https://support.cognex.com/docs/vpronine_925sr1/support/EN/AboutThisRelease.pdf) | **9.25 SR1**。用于查版本变更与运行环境要求。 |
 
-## 在装有 9.25 的电脑离线查阅
+截至 2026-11-27，原先的 9.25 SR1 Programming Reference 直链在浏览器里返回 404。完整的 9.25 初版和 9.25 SR1 在线 API 目录目前均未找到可用入口。网上搜到一个页面标题时，打开后还要看页面是否存在以及版本是否匹配。9.22 可以辅助理解用法，查询 9.25 特定重载、参数或版本差异时，需要 9.25 的版本资料作为依据。
 
-1. 从 Windows 开始菜单打开已安装的 VisionPro 文档，在编程参考中按完整类名搜索。此前上传的 `.lnk` 是 Windows 快捷方式，它指向原电脑上的文件或启动目标。
-2. 若要找到快捷方式背后的文档，在 Windows 查看该快捷方式的「属性 → 目标」。保留安装目录中的原始帮助，仓库只需记下版本、帮助标题与检索词。
-3. 在线类页打不开，或项目用的是 9.25 初版时，在 Visual Studio 的「视图 → 对象浏览器」选中项目引用的 Cognex 程序集，核对命名空间、重载、参数类型及返回类型。记录程序集版本以及 DLL 的文件版本，以便复查。
+## 从仓库找常用类
+
+| 在查什么 | 知识库笔记 |
+| --- | --- |
+| 工具基类、区域接口、掩膜 | [API 与自定义工具](../api-and-custom-tools.md) |
+| 仿射矩形、角度、坐标空间 | [坐标空间和几何](../coordinate-spaces.md) |
+| Blob、定位、卡尺与识码 | [2D 工具与项目排查](../2d-tools.md) |
+| ToolBlock、Job、运行记录 | [ToolBlock 与 Job 脚本](../scripts.md) |
+| CogImage16Range、标定、平面拟合 | [16 位深度图与平面距离](../depth-and-planes.md) |
 
 | 想查什么 | 搜索词 |
 | --- | --- |
@@ -21,4 +28,4 @@
 | 深度与标定 | CogImage16Range、Range Image、Fit Plane、3D Field Calibration |
 | 变换与保存 | CogTransform2DLinear、SelectedSpaceName、CogSerializer |
 
-仓库用 Markdown 保存自己的解释和官方链接。离线原件由 VisionPro 安装提供，这样 Git 克隆和网页浏览都无需传输整套帮助文件。
+如需以后从任意电脑取回原版帮助，需先获得完整的 9.25 官方文件，再按许可存入有权限控制的云端。此前仓库里上传的是 Windows 的 `.lnk` 快捷方式，里面没有 API 正文。

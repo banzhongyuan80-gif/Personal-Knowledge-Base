@@ -4,7 +4,7 @@
 
 | 主题 | 内容 |
 | --- | --- |
-| [官方 API 文档](官方API文档/README.md) | 在线编程参考、离线帮助、类和成员检索 |
+| [官方 API 文档](官方API文档/README.md) | 换电脑后在线查阅、官方目录及版本说明 |
 | [API 与自定义工具](api-and-custom-tools.md) | CogToolBase、区域接口、掩膜、序列化、VTT |
 | [坐标空间和几何](coordinate-spaces.md) | 定位前后的角度、仿射矩形、夹角与变换 |
 | [2D 工具与项目排查](2d-tools.md) | Blob、PMAlign、卡尺、DataMatrix、焊印 |
