@@ -1,6 +1,12 @@
-# 官方 API 文档在线索引
+# 官方 API 文档
 
-换电脑后，有网络即可打开 Cognex 的公开资料。登录 GitHub 后，也可以直接在私有仓库查看中文笔记和常用类名。
+## 下载 VisionPro 9.25 中文帮助
+
+[下载 VisionPro.Documentation.chm](https://github.com/banzhongyuan80-gif/Personal-Knowledge-Base/releases/download/visionpro-9.25-docs/VisionPro.Documentation.chm)（约 130 MiB）。换电脑后，登录有仓库权限的 GitHub 账号即可下载。在 Windows 上打开 CHM 后可搜索 API 类及成员，无需安装 VisionPro。
+
+SHA-256：`f4f124b71f345bfe5a1aeda0a557e6bf65017c3da133717148191a2c1822f565`
+
+## Cognex 在线资料
 
 | 在线入口 | 版本与用途 |
 | --- | --- |
@@ -27,5 +33,3 @@
 | 边缘、定位和识别 | CogCaliperTool、CogFindLineTool、CogBlobTool、CogPMAlignTool、CogIDTool |
 | 深度与标定 | CogImage16Range、Range Image、Fit Plane、3D Field Calibration |
 | 变换与保存 | CogTransform2DLinear、SelectedSpaceName、CogSerializer |
-
-如需以后从任意电脑取回原版帮助，需先获得完整的 9.25 官方文件，再按许可存入有权限控制的云端。此前仓库里上传的是 Windows 的 `.lnk` 快捷方式，里面没有 API 正文。
